@@ -1,10 +1,10 @@
-# CarePoint – Hospital Management System
+#MEDINOVA
 
 ## 1. Project Overview
 CarePoint is a web-based Hospital Management System developed using Java and Spring Boot. It provides a simple interface to manage patient records, perform CRUD operations, and generate reports.
 
 **Live Application:**  
-https://hospital-management-system-app.up.railway.app/
+hospita-management-system-production.up.railway.app
 
 ## 2. Features
 - Add new patient records.
@@ -37,7 +37,7 @@ https://hospital-management-system-app.up.railway.app/
 ## 4. Project Structure
 
 ```text
-CarePoint_Hospital_Management_System/
+MEDINOVA
 │
 ├── database/
 │   └── create_database.sql
@@ -143,9 +143,9 @@ docs/API_TESTING.md
 
 ## 10. Project Information
 
-- **Project Name:** CarePoint – Hospital Management System
-- **Developer:** Gowda Harshita Doddaswamy
-- **USN:** 4AL24CS075
+- **Project Name:**MEDINOVA
+- **Developer:** DHANYA S CHULKI
+- **USN:** 4AL24CS066
 - **Department:** Computer Science and Engineering
 - **College:** Alva's Institute of Engineering and Technology
 
