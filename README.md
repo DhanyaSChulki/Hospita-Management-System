@@ -4,7 +4,7 @@
 CarePoint is a web-based Hospital Management System developed using Java and Spring Boot. It provides a simple interface to manage patient records, perform CRUD operations, and generate reports.
 
 **Live Application:**  
-hospita-management-system-production.up.railway.app
+https://hospita-management-system-production.up.railway.app/#dashboard
 
 ## 2. Features
 - Add new patient records.
